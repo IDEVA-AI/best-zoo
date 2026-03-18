@@ -20,6 +20,7 @@ const Index = () => (
       <Comparison />
       <Testimonials />
       <VideoCarousel />
+      <InstagramFeed />
       <CTASection />
     </main>
     <Footer />
