@@ -1,0 +1,43 @@
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
+
+const Navbar = () => {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <nav className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border" role="navigation" aria-label="Menu principal">
+      <div className="container-content px-5 md:px-6 h-20 flex items-center justify-between">
+        <a href="#" className="text-2xl font-black tracking-tighter text-primary" aria-label="Best Zoo - Página inicial">
+          best zoo
+        </a>
+
+        <div className="hidden md:flex gap-8 text-sm font-medium text-muted-foreground">
+          <a href="#sobre" className="hover:text-primary transition-colors">Sobre</a>
+          <a href="#servicos" className="hover:text-primary transition-colors">Serviços</a>
+          <a href="#diferenciais" className="hover:text-primary transition-colors">Diferenciais</a>
+          <a href="#depoimentos" className="hover:text-primary transition-colors">Depoimentos</a>
+        </div>
+
+        <a href="https://wa.me/551141920387" className="hidden md:inline-flex btn-nav" aria-label="Falar com Especialista via WhatsApp">
+          Falar com Especialista
+        </a>
+
+        <button onClick={() => setOpen(!open)} className="md:hidden p-2 text-foreground" aria-label="Abrir menu">
+          {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        </button>
+      </div>
+
+      {open && (
+        <div className="md:hidden bg-background border-b border-border px-5 pb-6 space-y-4">
+          <a href="#sobre" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Sobre</a>
+          <a href="#servicos" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Serviços</a>
+          <a href="#diferenciais" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Diferenciais</a>
+          <a href="#depoimentos" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Depoimentos</a>
+          <a href="https://wa.me/551141920387" className="block btn-nav text-center">Falar com Especialista</a>
+        </div>
+      )}
+    </nav>
+  );
+};
+
+export default Navbar;
