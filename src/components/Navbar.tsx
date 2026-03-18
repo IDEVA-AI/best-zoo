@@ -21,7 +21,7 @@ const Navbar = () => {
           <a href="#localizacao" className="hover:text-primary transition-colors">Localização</a>
         </div>
 
-        <a href="https://wa.me/551141920387" className="hidden md:inline-flex btn-nav" aria-label="Falar com Especialista via WhatsApp">
+        <a href="https://wa.me/551141920387" className="hidden lg:inline-flex btn-nav" aria-label="Falar com Especialista via WhatsApp">
           Falar com Especialista
         </a>
 
