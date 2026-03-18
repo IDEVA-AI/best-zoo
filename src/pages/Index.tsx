@@ -6,6 +6,7 @@ import Comparison from "@/components/Comparison";
 import Testimonials from "@/components/Testimonials";
 import CTASection from "@/components/CTASection";
 import VideoCarousel from "@/components/VideoCarousel";
+import InstagramFeed from "@/components/InstagramFeed";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
@@ -19,6 +20,7 @@ const Index = () => (
       <Comparison />
       <Testimonials />
       <VideoCarousel />
+      <InstagramFeed />
       <CTASection />
     </main>
     <Footer />
