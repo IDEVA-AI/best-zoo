@@ -5,6 +5,7 @@ import Services from "@/components/Services";
 import Comparison from "@/components/Comparison";
 import Testimonials from "@/components/Testimonials";
 import CTASection from "@/components/CTASection";
+import VideoCarousel from "@/components/VideoCarousel";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
