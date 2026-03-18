@@ -18,6 +18,7 @@ const Index = () => (
       <Services />
       <Comparison />
       <Testimonials />
+      <VideoCarousel />
       <CTASection />
     </main>
     <Footer />
