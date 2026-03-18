@@ -1,10 +1,11 @@
 import { MapPin, Clock, MessageCircle, Instagram } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => (
   <footer className="bg-background border-t border-border pt-16 md:pt-20 pb-8">
     <div className="container-content px-5 md:px-6 grid md:grid-cols-4 gap-10 md:gap-12 mb-12 md:mb-16">
       <div className="md:col-span-2">
-        <div className="text-3xl font-black text-primary mb-5">best zoo</div>
+        <img src={logo} alt="Best Zoo" className="h-14 w-auto mb-5" />
         <p className="text-muted-foreground max-w-sm leading-relaxed">
           Garantimos a longevidade e vitalidade do seu pet com um cuidado completo e sem estresse em Aldeia da Serra.
         </p>
