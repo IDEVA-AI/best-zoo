@@ -12,11 +12,13 @@ const Navbar = () => {
           <img src={logo} alt="Best Zoo" className="h-12 w-auto" />
         </a>
 
-        <div className="hidden md:flex gap-8 text-sm font-medium text-muted-foreground">
+        <div className="hidden lg:flex gap-6 text-sm font-medium text-muted-foreground">
           <a href="#sobre" className="hover:text-primary transition-colors">Sobre</a>
           <a href="#servicos" className="hover:text-primary transition-colors">Serviços</a>
-          <a href="#diferenciais" className="hover:text-primary transition-colors">Diferenciais</a>
-          <a href="#depoimentos" className="hover:text-primary transition-colors">Depoimentos</a>
+          <a href="#equipe" className="hover:text-primary transition-colors">Equipe</a>
+          <a href="#dicas" className="hover:text-primary transition-colors">Blog</a>
+          <a href="#faq" className="hover:text-primary transition-colors">FAQ</a>
+          <a href="#localizacao" className="hover:text-primary transition-colors">Localização</a>
         </div>
 
         <a href="https://wa.me/551141920387" className="hidden md:inline-flex btn-nav" aria-label="Falar com Especialista via WhatsApp">
