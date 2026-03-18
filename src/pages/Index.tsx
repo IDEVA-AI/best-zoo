@@ -3,10 +3,14 @@ import Hero from "@/components/Hero";
 import AboutTimeline from "@/components/AboutTimeline";
 import Services from "@/components/Services";
 import Comparison from "@/components/Comparison";
+import TeamGallery from "@/components/TeamGallery";
 import Testimonials from "@/components/Testimonials";
-import CTASection from "@/components/CTASection";
+import BlogTips from "@/components/BlogTips";
 import VideoCarousel from "@/components/VideoCarousel";
 import InstagramFeed from "@/components/InstagramFeed";
+import FAQ from "@/components/FAQ";
+import LocationMap from "@/components/LocationMap";
+import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
@@ -18,9 +22,13 @@ const Index = () => (
       <AboutTimeline />
       <Services />
       <Comparison />
+      <TeamGallery />
       <Testimonials />
+      <BlogTips />
       <VideoCarousel />
       <InstagramFeed />
+      <FAQ />
+      <LocationMap />
       <CTASection />
     </main>
     <Footer />
