@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
@@ -7,8 +8,8 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border" role="navigation" aria-label="Menu principal">
       <div className="container-content px-5 md:px-6 h-20 flex items-center justify-between">
-        <a href="#" className="text-2xl font-black tracking-tighter text-primary" aria-label="Best Zoo - Página inicial">
-          best zoo
+        <a href="#" aria-label="Best Zoo - Página inicial">
+          <img src={logo} alt="Best Zoo" className="h-12 w-auto" />
         </a>
 
         <div className="hidden md:flex gap-8 text-sm font-medium text-muted-foreground">
