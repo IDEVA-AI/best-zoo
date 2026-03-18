@@ -25,7 +25,7 @@ const Navbar = () => {
           Falar com Especialista
         </a>
 
-        <button onClick={() => setOpen(!open)} className="md:hidden p-2 text-foreground" aria-label="Abrir menu">
+        <button onClick={() => setOpen(!open)} className="lg:hidden p-2 text-foreground" aria-label="Abrir menu">
           {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </div>
