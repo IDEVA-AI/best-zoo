@@ -31,11 +31,13 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <div className="md:hidden bg-background border-b border-border px-5 pb-6 space-y-4">
+        <div className="lg:hidden bg-background border-b border-border px-5 pb-6 space-y-4">
           <a href="#sobre" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Sobre</a>
           <a href="#servicos" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Serviços</a>
-          <a href="#diferenciais" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Diferenciais</a>
-          <a href="#depoimentos" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Depoimentos</a>
+          <a href="#equipe" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Equipe</a>
+          <a href="#dicas" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Blog</a>
+          <a href="#faq" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">FAQ</a>
+          <a href="#localizacao" onClick={() => setOpen(false)} className="block text-sm font-medium text-muted-foreground hover:text-primary">Localização</a>
           <a href="https://wa.me/551141920387" className="block btn-nav text-center">Falar com Especialista</a>
         </div>
       )}
