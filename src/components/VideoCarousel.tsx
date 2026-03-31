@@ -2,27 +2,30 @@ import { useState, useRef } from "react";
 import { ChevronLeft, ChevronRight, Play } from "lucide-react";
 import { motion } from "framer-motion";
 
-// Video IDs from the Best Zoo YouTube channel — update these with real video IDs
 const videos = [
   {
-    id: "dQw4w9WgXcQ",
-    title: "Manejo Gentil: Como Funciona na Best Zoo",
+    id: "Zz4rYyfaXec",
+    title: "OH MY CHEF | Alimentação Natural para seu Pet",
   },
   {
-    id: "dQw4w9WgXcQ",
-    title: "Dicas de Cuidado Preventivo para o Seu Pet",
+    id: "iYjvupKRBcY",
+    title: "Dica de Banho Medicinal para seu Pet | com dra. Renata Dourado",
   },
   {
-    id: "dQw4w9WgXcQ",
-    title: "Conheça Nossa Clínica em Aldeia da Serra",
+    id: "8jqelmYKPp0",
+    title: "DICA LINHA LIVELONG | com dra. Renata Dourado",
   },
   {
-    id: "dQw4w9WgXcQ",
-    title: "Vacinas: Tudo o Que Você Precisa Saber",
+    id: "lGiMGAbz4_c",
+    title: "Limpeza de Tártaro do seu PET | com dra. Renata Dourado",
   },
   {
-    id: "dQw4w9WgXcQ",
-    title: "Nutrição Pet: Produtos Premium Selecionados",
+    id: "YNBkI7zETNQ",
+    title: "ALIMENTAÇÃO NATURAL PARA SEU PET",
+  },
+  {
+    id: "2e_fDQ4av8Q",
+    title: "GRATA SURPRESA | BEST ZOO",
   },
 ];
 
